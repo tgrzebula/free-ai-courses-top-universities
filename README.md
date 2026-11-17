@@ -5,6 +5,7 @@ A curated collection of completely **free**, **up-to-date** courses (mostly from
 ## ⭐ Top picks
 - **[CS146S: The Modern Software Developer (Stanford, Fall 2026)](https://themodernsoftware.dev/)** - how to build software with **coding agents**
 - **[11-768: AI Agents (CMU, Fall 2026)](https://www.cmu-agents.com/)** - how to build **AI agents**
+- **[CS329Z: Engineering AI Agents (Stanford, Fall 2026)](https://cs329z.stanford.edu/)** 
 
 ---
 
