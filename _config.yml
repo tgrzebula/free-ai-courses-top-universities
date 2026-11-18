@@ -1,10 +1,8 @@
-title: Free AI Learning Resources 📚
-tagline: Free AI courses from Stanford, MIT, Harvard and CMU (2025/2026)
+title: Free University AI Courses 📚
+tagline: Stanford, MIT, Harvard and CMU — 2025/2026 syllabi with lecture videos
 description: >-
   Curated list of completely free, up-to-date AI courses from top universities —
   Stanford, MIT, Harvard, CMU — with lecture videos, slides and course websites.
-url: https://tgrzebula.github.io
-baseurl: /free-ai-learning-resources
 lang: en-US
 theme: jekyll-theme-cayman
 plugins:
