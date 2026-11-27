@@ -1,4 +1,4 @@
-A curated collection of completely **free**, **up-to-date** courses (mostly from **2025/2026**) from **top universities**, focusing on AI.
+A curated collection of completely **free**, **up-to-date AI courses** (mostly **2025/2026**) from **top universities** — Stanford, MIT, Harvard, CMU and Berkeley.
 
 ---
 
