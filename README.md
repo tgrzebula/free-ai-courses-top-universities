@@ -53,7 +53,8 @@ A curated collection of completely **free**, **up-to-date AI courses** (mostly *
 
 ### CS230: Deep Learning (Stanford, Autumn 2025)
 - [Course Website](https://cs230.stanford.edu/)
-- [Lectures on YouTube](https://www.youtube.com/playlist?list=PLoROMvodv4rNRRGdS0rBbXOUGA0wjdh1X) - newer than the Fall 2018 videos linked on the course website
+- [Autumn 2025 lectures on YouTube](https://www.youtube.com/playlist?list=PLoROMvodv4rNRRGdS0rBbXOUGA0wjdh1X)
+- New Autumn 2026 recordings: [Lecture 7 (Reinforcement Learning: Q-Learning, RLHF & GRPO)](https://www.youtube.com/watch?v=B2PKxZvy8L8) and [Lecture 8 (Prompting, RAG & Agents)](https://www.youtube.com/watch?v=4nqAwz7TXtE)
 - Taught by Andrew Ng and others
 - **Topics:** neural networks, CNNs, RNNs, supervised and self-supervised learning, adversarial robustness, generative models, deep reinforcement learning, AI project strategy
 - 9 lectures
