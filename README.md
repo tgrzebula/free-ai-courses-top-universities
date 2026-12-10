@@ -41,9 +41,11 @@ A curated collection of completely **free**, **up-to-date AI courses** (mostly *
 
 ## Deep Learning
 
-### 6.S191 Introduction to Deep Learning (MIT, 2026)
-- [Course Website](https://introtodeeplearning.com/)
+### 6.S191 Introduction to Deep Learning (MIT, January 2026)
+- [Course Website](https://introtodeeplearning.com/2026/index.html)
+- [Lectures on YouTube](https://www.youtube.com/playlist?list=PLtBw6njQRU-rwp5__7C0oIVt26ZgjG9NI) - the first 9 videos are from 2026, followed by recordings of all editions back to 2018
 - 9 Lectures, 3 Labs
+- Held every year since 2017; next edition: [January 4-8, 2027](https://introtodeeplearning.com/)
 
 ### 15.773 Hands-on Deep Learning (MIT, Spring 2024)
 - [MIT OpenCourseWare Link](https://ocw.mit.edu/courses/15-773-hands-on-deep-learning-spring-2024/)
