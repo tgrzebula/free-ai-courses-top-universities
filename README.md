@@ -90,7 +90,7 @@ A curated collection of completely **free**, **up-to-date AI courses** (mostly *
 
 ### CS329Z: Engineering AI Agents (Stanford, Fall 2026)
 - [Course Website](https://cs329z.stanford.edu/)
-- [Lectures on YouTube](https://www.youtube.com/playlist?list=PLPRcF5HR02_U) - 18 videos (16 lectures, a Terminal-Bench guest lecture and a fireside chat with Andrew Ng)
+- [Lectures on YouTube](https://www.youtube.com/playlist?list=PLPRcF5HR02_U) - 18 videos (16 lectures, a Terminal-Bench guest lecture and a fireside chat with Andrew Ng), plus a separate guest lecture: [How SWE-bench Was Built](https://www.youtube.com/watch?v=heiGKFgvJvk)
 - Co-taught by a SWE-bench co-creator and a DSPy core contributor
 - **Topics:** LLMs for builders, RAG, tool use and function calling, agent frameworks and design patterns, memory architectures, multi-agent systems, optimization, data for agentic systems, evaluation and benchmark design, LLM-as-judge, agent safety and guardrails, coding agents, proactive agents
 - 19 lectures, 2 assignments + project
