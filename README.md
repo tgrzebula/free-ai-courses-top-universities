@@ -30,8 +30,9 @@ A curated collection of completely **free**, **up-to-date AI courses** (mostly *
 
 ### CS193T: Thinking with AI (Stanford, Autumn 2026)
 - [Course Website](https://web.stanford.edu/class/archive/cs/cs193t/cs193t.1272/)
-- [Lecture 1 on YouTube](https://www.youtube.com/watch?v=I7zvCSGMkoc) - ongoing
+- [Lectures on YouTube](https://www.youtube.com/playlist?list=PLDrJO3v_iAZY) - 9 videos (8 lectures and a guest panel on AI in research)
 - How to **use** AI tools effectively, for non-programmers: advanced prompting, agentic workflows, auditing AI output
+- 9 assignments, materials available
 
 ### 1-hour Introduction to AI by Prof. Malan - part of CS50’s Introduction to Computer Science
 - [Lecture Video & Materials](https://cs50.harvard.edu/x/weeks/ai/)
@@ -89,11 +90,10 @@ A curated collection of completely **free**, **up-to-date AI courses** (mostly *
 
 ### CS329Z: Engineering AI Agents (Stanford, Fall 2026)
 - [Course Website](https://cs329z.stanford.edu/)
-- [Lectures on YouTube](https://www.youtube.com/playlist?list=PLPRcF5HR02_U) - ongoing (lecture 1 published on 2026-11-10)
+- [Lectures on YouTube](https://www.youtube.com/playlist?list=PLPRcF5HR02_U) - 18 videos (16 lectures, a Terminal-Bench guest lecture and a fireside chat with Andrew Ng)
 - Co-taught by a SWE-bench co-creator and a DSPy core contributor
 - **Topics:** LLMs for builders, RAG, tool use and function calling, agent frameworks and design patterns, memory architectures, multi-agent systems, optimization, data for agentic systems, evaluation and benchmark design, LLM-as-judge, agent safety and guardrails, coding agents, proactive agents
 - 19 lectures, 2 assignments + project
-- [Unofficial AI-generated video walkthroughs on YouTube](https://www.youtube.com/playlist?list=PLVKEyLMx8AmU) - **Not the real lectures**, only AI narration of the public slides; a stopgap while the official playlist fills up
 - [Unofficial notes on Notion](https://app.notion.com/p/Stanford-CS329Z-Engineering-AI-Agents-40bbeb410d4a81508326e66407927ed1)
 
 ### CS2680: Modern AI Systems: Agents and System Optimizations (Harvard, Fall 2026)
