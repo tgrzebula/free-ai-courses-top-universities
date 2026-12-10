@@ -4,8 +4,8 @@ A curated collection of completely **free**, **up-to-date AI courses** (mostly *
 
 ## ⭐ Top picks
 - **[CS146S: The Modern Software Developer (Stanford, Fall 2026)](https://themodernsoftware.dev/)** - how to build software with **coding agents**
+- **[CS329Z: Engineering AI Agents (Stanford, Fall 2026)](https://cs329z.stanford.edu/)** - how to build **AI agents**
 - **[11-768: AI Agents (CMU, Fall 2026)](https://www.cmu-agents.com/)** - how to build **AI agents**
-- **[CS329Z: Engineering AI Agents (Stanford, Fall 2026)](https://cs329z.stanford.edu/)** 
 
 ---
 
@@ -65,7 +65,7 @@ A curated collection of completely **free**, **up-to-date AI courses** (mostly *
 
 ### CME295: Transformers & Large Language Models (Stanford, Autumn 2026)
 - [Course Website](https://cme295.stanford.edu/)
-- [Lectures on YouTube](https://www.youtube.com/playlist?list=PLakGfbKCei80) - ongoing
+- [Lectures on YouTube](https://www.youtube.com/playlist?list=PLakGfbKCei80) - ongoing (8 of 9 lectures as of 2026-12-10)
 - [Autumn 2025 lectures (complete)](https://www.youtube.com/playlist?list=PLoROMvodv4rOCXd21gf0CF4xr35yINeOy)
 - **Topics:** Transformers, LLMs, LLM training, reinforcement learning with LLMs, LLM systems, AI agents, LLM evaluation, diffusion LLMs, trending topics
 - 9 lectures, no homework (midterm + final exam only)
@@ -83,7 +83,7 @@ A curated collection of completely **free**, **up-to-date AI courses** (mostly *
 
 ### 11-768: AI Agents (CMU, Fall 2026) ⭐
 - [Course Website](https://www.cmu-agents.com/)
-- [Lectures on YouTube](https://www.youtube.com/playlist?list=PLSN0qpDfUvTM) - ongoing
+- [Lectures on YouTube](https://www.youtube.com/playlist?list=PLSN0qpDfUvTM) - ongoing (14 of 23 lectures as of 2026-12-10)
 - Co-taught by an OpenHands co-founder
 - **Topics:** tool use, context management, skills and memory, planning and multi-agent coordination, coding agents, computer use agents, deep research agents, SFT and reinforcement learning, agent safety and monitoring, frameworks (OpenHands, LangGraph), human-agent interaction, search (critic models, tree search)
 - 23 lectures (including guest lectures), 3 assignments + team research project
